@@ -1,0 +1,8 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "leoprevent",
+  "displayName": "LeoPrevent",
+  "version": "0.2.53",
+  "description": "Reviews Antigravity changes and sends security findings back through its Stop hook.",
+  "homepage": "https://leotrace.io"
+}
