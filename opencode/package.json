@@ -1,0 +1,16 @@
+{
+  "name": "@leotrace/opencode-leoprevent",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.2.5 <3"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.5.1"
+  }
+}
