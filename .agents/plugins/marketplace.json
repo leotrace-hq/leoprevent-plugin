@@ -1,0 +1,34 @@
+{
+  "name": "leotrace",
+  "interface": {
+    "displayName": "LeoTrace"
+  },
+  "plugins": [
+    {
+      "name": "leoprevent",
+      "description": "Makes Codex generate more secure code. A Stop hook re-wakes the agent to review and fix its own changes against LeoTrace's security rules before the developer sees \"done\".",
+      "version": "0.2.57",
+      "source": {
+        "source": "local",
+        "path": "./.agents/plugins/leoprevent"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Security"
+    },
+    {
+      "name": "leoprevent-auto",
+      "description": "LeoPrevent for people who ran npx leotrace, which adds its three hooks to your own Codex settings. On its own this package reviews nothing. To install by hand, choose the other LeoPrevent plugin.",
+      "version": "0.2.57",
+      "source": {
+        "source": "local",
+        "path": "./.agents/plugins/leoprevent-auto"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Security"
+    }
+  ]
+}
